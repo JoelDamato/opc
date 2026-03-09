@@ -372,6 +372,7 @@
     "markdown-it": "^14.1.1",
     "node-domexception": "npm:@nolyfill/domexception@^1.0.28",
     "node-edge-tts": "^1.2.10",
+    "openclaw": "^2026.3.2",
     "opusscript": "^0.1.1",
     "osc-progress": "^0.3.0",
     "pdfjs-dist": "^5.5.207",
